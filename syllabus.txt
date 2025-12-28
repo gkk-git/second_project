@@ -1,0 +1,7 @@
+Syllabus for Data Scientists
+
+1. Python Foundations
+2. Statistics Essentials
+3. Machine Learning Associate
+4. Machine Learning Expert
+5. Advanced Data Science
