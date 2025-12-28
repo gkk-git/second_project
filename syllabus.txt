@@ -5,3 +5,4 @@ Syllabus for Data Scientists
 3. Machine Learning Associate
 4. Machine Learning Expert
 5. Advanced Data Science
+6. SQL and MongoDB
